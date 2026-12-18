@@ -1,0 +1,6 @@
+services:
+  router-nspk:
+    image: ${ROUTER_IMAGE:-innorouter:01}
+    restart: unless-stopped
+    ports:
+      - "${ROUTER_PORT:-8090}:8090"
